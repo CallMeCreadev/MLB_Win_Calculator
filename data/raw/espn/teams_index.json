@@ -1,0 +1,242 @@
+[
+  {
+    "slug": "chw",
+    "displayName": "Chicago White Sox",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/chw/chicago-white-sox",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/chw/chicago-white-sox",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/chw/chicago-white-sox",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/chw/chicago-white-sox"
+  },
+  {
+    "slug": "cle",
+    "displayName": "Cleveland Guardians",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/cle/cleveland-guardians",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/cle/cleveland-guardians",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/cle/cleveland-guardians",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/cle/cleveland-guardians"
+  },
+  {
+    "slug": "det",
+    "displayName": "Detroit Tigers",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/det/detroit-tigers",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/det/detroit-tigers",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/det/detroit-tigers",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/det/detroit-tigers"
+  },
+  {
+    "slug": "kc",
+    "displayName": "Kansas City Royals",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/kc/kansas-city-royals",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/kc/kansas-city-royals",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/kc/kansas-city-royals",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/kc/kansas-city-royals"
+  },
+  {
+    "slug": "min",
+    "displayName": "Minnesota Twins",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/min/minnesota-twins",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/min/minnesota-twins",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/min/minnesota-twins",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/min/minnesota-twins"
+  },
+  {
+    "slug": "bal",
+    "displayName": "Baltimore Orioles",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/bal/baltimore-orioles",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/bal/baltimore-orioles",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/bal/baltimore-orioles",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/bal/baltimore-orioles"
+  },
+  {
+    "slug": "bos",
+    "displayName": "Boston Red Sox",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/bos/boston-red-sox",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/bos/boston-red-sox",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/bos/boston-red-sox",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/bos/boston-red-sox"
+  },
+  {
+    "slug": "nyy",
+    "displayName": "New York Yankees",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/nyy/new-york-yankees",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/nyy/new-york-yankees",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/nyy/new-york-yankees",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/nyy/new-york-yankees"
+  },
+  {
+    "slug": "tb",
+    "displayName": "Tampa Bay Rays",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/tb/tampa-bay-rays",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/tb/tampa-bay-rays",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/tb/tampa-bay-rays",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/tb/tampa-bay-rays"
+  },
+  {
+    "slug": "tor",
+    "displayName": "Toronto Blue Jays",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/tor/toronto-blue-jays",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/tor/toronto-blue-jays",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/tor/toronto-blue-jays",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/tor/toronto-blue-jays"
+  },
+  {
+    "slug": "ath",
+    "displayName": "Athletics",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/ath/athletics",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/ath/athletics",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/ath/athletics",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/ath/athletics"
+  },
+  {
+    "slug": "hou",
+    "displayName": "Houston Astros",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/hou/houston-astros",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/hou/houston-astros",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/hou/houston-astros",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/hou/houston-astros"
+  },
+  {
+    "slug": "laa",
+    "displayName": "Los Angeles Angels",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/laa/los-angeles-angels",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/laa/los-angeles-angels",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/laa/los-angeles-angels",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/laa/los-angeles-angels"
+  },
+  {
+    "slug": "sea",
+    "displayName": "Seattle Mariners",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/sea/seattle-mariners",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/sea/seattle-mariners",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/sea/seattle-mariners",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/sea/seattle-mariners"
+  },
+  {
+    "slug": "tex",
+    "displayName": "Texas Rangers",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/tex/texas-rangers",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/tex/texas-rangers",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/tex/texas-rangers",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/tex/texas-rangers"
+  },
+  {
+    "slug": "chc",
+    "displayName": "Chicago Cubs",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/chc/chicago-cubs",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/chc/chicago-cubs",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/chc/chicago-cubs",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/chc/chicago-cubs"
+  },
+  {
+    "slug": "cin",
+    "displayName": "Cincinnati Reds",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/cin/cincinnati-reds",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/cin/cincinnati-reds",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/cin/cincinnati-reds",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/cin/cincinnati-reds"
+  },
+  {
+    "slug": "mil",
+    "displayName": "Milwaukee Brewers",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/mil/milwaukee-brewers",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/mil/milwaukee-brewers",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/mil/milwaukee-brewers",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/mil/milwaukee-brewers"
+  },
+  {
+    "slug": "pit",
+    "displayName": "Pittsburgh Pirates",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/pit/pittsburgh-pirates",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/pit/pittsburgh-pirates",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/pit/pittsburgh-pirates",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/pit/pittsburgh-pirates"
+  },
+  {
+    "slug": "stl",
+    "displayName": "St Louis Cardinals",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/stl/st-louis-cardinals",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/stl/st-louis-cardinals",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/stl/st-louis-cardinals",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/stl/st-louis-cardinals"
+  },
+  {
+    "slug": "atl",
+    "displayName": "Atlanta Braves",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/atl/atlanta-braves",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/atl/atlanta-braves",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/atl/atlanta-braves",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/atl/atlanta-braves"
+  },
+  {
+    "slug": "mia",
+    "displayName": "Miami Marlins",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/mia/miami-marlins",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/mia/miami-marlins",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/mia/miami-marlins",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/mia/miami-marlins"
+  },
+  {
+    "slug": "nym",
+    "displayName": "New York Mets",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/nym/new-york-mets",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/nym/new-york-mets",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/nym/new-york-mets",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/nym/new-york-mets"
+  },
+  {
+    "slug": "phi",
+    "displayName": "Philadelphia Phillies",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/phi/philadelphia-phillies",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/phi/philadelphia-phillies",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/phi/philadelphia-phillies",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/phi/philadelphia-phillies"
+  },
+  {
+    "slug": "wsh",
+    "displayName": "Washington Nationals",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/wsh/washington-nationals",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/wsh/washington-nationals",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/wsh/washington-nationals",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/wsh/washington-nationals"
+  },
+  {
+    "slug": "ari",
+    "displayName": "Arizona Diamondbacks",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/ari/arizona-diamondbacks",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/ari/arizona-diamondbacks",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/ari/arizona-diamondbacks",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/ari/arizona-diamondbacks"
+  },
+  {
+    "slug": "col",
+    "displayName": "Colorado Rockies",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/col/colorado-rockies",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/col/colorado-rockies",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/col/colorado-rockies",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/col/colorado-rockies"
+  },
+  {
+    "slug": "lad",
+    "displayName": "Los Angeles Dodgers",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/lad/los-angeles-dodgers",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/lad/los-angeles-dodgers",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/lad/los-angeles-dodgers",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/lad/los-angeles-dodgers"
+  },
+  {
+    "slug": "sd",
+    "displayName": "San Diego Padres",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/sd/san-diego-padres",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/sd/san-diego-padres",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/sd/san-diego-padres",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/sd/san-diego-padres"
+  },
+  {
+    "slug": "sf",
+    "displayName": "San Francisco Giants",
+    "teamUrl": "https://www.espn.com/mlb/team/_/name/sf/san-francisco-giants",
+    "rosterUrl": "https://www.espn.com/mlb/team/roster/_/name/sf/san-francisco-giants",
+    "scheduleUrl": "https://www.espn.com/mlb/team/schedule/_/name/sf/san-francisco-giants",
+    "statsUrl": "https://www.espn.com/mlb/team/stats/_/name/sf/san-francisco-giants"
+  }
+]
